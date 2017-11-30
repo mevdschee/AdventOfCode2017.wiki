@@ -1,8 +1,10 @@
 Welcome to the AdventOfCode2017 wiki!
 
-### Friends
-
-- https://github.com/amochtar/adventofcode-2017
-- https://github.com/jasperstein/advent-of-code
-- https://github.com/hierynomus/code-challenges
-- https://github.com/mvdriel/AdventOfCode2017
+- Open Source-projects of Xebians: https://xebia.com/open-source
+- To work for Xebia: https://xebiatalent.com/
+- The site of Xebia Academy: https://training.xebia.com/
+- Public AoC repositories
+  - https://github.com/amochtar/adventofcode-2017
+  - https://github.com/jasperstein/advent-of-code
+  - https://github.com/hierynomus/code-challenges
+  - https://github.com/mvdriel/AdventOfCode2017
