@@ -8,3 +8,4 @@ Welcome to the AdventOfCode2017 wiki!
   - https://github.com/jasperstein/advent-of-code
   - https://github.com/hierynomus/code-challenges
   - https://github.com/mvdriel/AdventOfCode2017
+  - https://github.com/Jessevanbekkum/aoc-2017
