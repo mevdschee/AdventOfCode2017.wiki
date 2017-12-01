@@ -5,7 +5,7 @@ Welcome to the AdventOfCode2017 wiki!
 - The site of Xebia Academy: https://training.xebia.com/
 - Solutions threads (Reddit)
   - https://www.reddit.com/r/adventofcode/comments/7gsrc2/2017_day_1_solutions/
-- Public AoC repositories
+- Public AoC repositories of Xebians:
   - https://github.com/amochtar/adventofcode-2017
   - https://github.com/jasperstein/advent-of-code
   - https://github.com/hierynomus/code-challenges
