@@ -10,6 +10,7 @@ Welcome to the AdventOfCode2017 wiki!
   - https://github.com/amochtar/adventofcode-2017
   - https://github.com/amolenaar/adventofcode2017
   - https://github.com/chit786/AdventOfCode2k17
+  - https://github.com/edudojevic/advent-of-code
   - https://github.com/hierynomus/code-challenges
   - https://github.com/jasperstein/advent-of-code
   - https://github.com/Jessevanbekkum/aoc-2017
