@@ -23,5 +23,6 @@ Welcome to the AdventOfCode2017 wiki!
 - To be published:
   - https://github.com/pgoultiaev/aoc2017
   - https://github.com/iverberk/advent-of-code-2017/
+  - https://github.com/wietsevenema/aoc
 
 pretty page: https://xebia.com/community/advent-of-code
