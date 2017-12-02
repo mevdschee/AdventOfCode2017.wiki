@@ -21,3 +21,5 @@ Welcome to the AdventOfCode2017 wiki!
   - https://github.com/jschulenklopper/adventofcode
   - https://github.com/sbeaumont/AoC
   
+
+pretty page: http://www.maurits.vdschee.nl/aoc/
