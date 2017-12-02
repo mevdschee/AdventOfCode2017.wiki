@@ -16,4 +16,5 @@ Welcome to the AdventOfCode2017 wiki!
   - https://github.com/Jessevanbekkum/aoc-2017
   - https://github.com/jochumb/aoc2017/
   - https://github.com/jschulenklopper/adventofcode
+  - https://github.com/sbeaumont/AoC
   
