@@ -7,6 +7,7 @@ Welcome to the AdventOfCode2017 wiki!
 - Solutions threads (Reddit)
   - https://www.reddit.com/r/adventofcode/comments/7gsrc2/2017_day_1_solutions/
   - https://www.reddit.com/r/adventofcode/comments/7h0rnm/2017_day_2_solutions/
+  - https://www.reddit.com/r/adventofcode/comments/7h7ufl/2017_day_3_solutions/
 - Public AoC repositories of Xebians:
   - https://github.com/AlbertBrand/aoc2017
   - https://github.com/amochtar/adventofcode-2017
