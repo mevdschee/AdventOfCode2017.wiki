@@ -22,9 +22,11 @@ Welcome to the AdventOfCode2017 wiki!
   - https://github.com/jschulenklopper/adventofcode
   - https://github.com/sbeaumont/AoC
 - To be published:
+  - https://github.com/angel-git/Advent2017
   - https://github.com/bastiaanb/advent-of-code-2017
   - https://github.com/iverberk/advent-of-code-2017/
   - https://github.com/pgoultiaev/aoc2017
+  - https://github.com/roeltrienekens/adventofcode2017
   - https://github.com/sendilkumarn/AdventOfCode2017
   - https://github.com/wietsevenema/aoc
 
