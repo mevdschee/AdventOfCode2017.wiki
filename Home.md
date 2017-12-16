@@ -23,6 +23,7 @@ Welcome to the AdventOfCode2017 wiki!
   - https://github.com/sendilkumarn/AdventOfCode2017
   - https://github.com/wietsevenema/aoc
 - To be published:
+  - https://github.com/0xR/advent-of-code-2017
   - https://github.com/fvanwijk/advent-of-code-2017
 - Without avatar:
   - https://github.com/angel-git/Advent2017
